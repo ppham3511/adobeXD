@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18.768" height="11.776" viewBox="0 0 18.768 11.776">
+  <defs>
+    <clipPath id="clip-path">
+      <path id="Shape" d="M294.771-18.973h1.1a1.1,1.1,0,0,1,1.1,1.1v2.208a1.1,1.1,0,0,1-1.1,1.1h-1.1a1.1,1.1,0,0,1-1.1-1.1v-2.208a1.1,1.1,0,0,1,1.1-1.1Zm5.152-2.208h1.1a1.1,1.1,0,0,1,1.1,1.1v4.416a1.1,1.1,0,0,1-1.1,1.1h-1.1a1.1,1.1,0,0,1-1.1-1.1v-4.416A1.1,1.1,0,0,1,299.923-21.181Zm5.152-2.576h1.1a1.1,1.1,0,0,1,1.1,1.1v6.992a1.1,1.1,0,0,1-1.1,1.1h-1.1a1.1,1.1,0,0,1-1.1-1.1v-6.992A1.1,1.1,0,0,1,305.075-23.757Zm5.152-2.576h1.1a1.1,1.1,0,0,1,1.1,1.1v9.568a1.1,1.1,0,0,1-1.1,1.1h-1.1a1.1,1.1,0,0,1-1.1-1.1v-9.568a1.1,1.1,0,0,1,1.1-1.1Z" transform="translate(-293.667 26.333)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Cellular_Connection" data-name="Cellular Connection" transform="translate(0 0)">
+    <g id="Cellular_Connection-2" data-name="Cellular Connection" transform="translate(0 0)" clip-path="url(#clip-path)">
+      <path id="Fill" d="M288.667-31.333h29.808V-8.517H288.667Z" transform="translate(-294.187 25.813)"/>
+    </g>
+  </g>
+</svg>
